@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joanatas — Desenvolvedor Backend & Arquiteto de Soluções</title>
+    <meta name="description"
+        content="Desenvolvedor Backend e Arquiteto de Soluções. Conectando software, hardware e processos de negócio com foco em automação, APIs e infraestrutura própria.">
+    <meta name="theme-color" content="#f8fafc">
+
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- sprite de icones inline -->
+    <svg class="sprite" aria-hidden="true" focusable="false">
+        <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7" /><line x1="4" y1="12" x2="20" y2="12" /><line x1="4" y1="17" x2="20" y2="17" /></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18" /><line x1="18" y1="6" x2="6" y2="18" /></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></symbol>
+        <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></symbol>
+        <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" /><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" /></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><polyline points="9 12 11 14 15 10" /></symbol>
+        <symbol id="i-api" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" /><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" /></symbol>
+        <symbol id="i-server" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2" /><rect x="2" y="14" width="20" height="8" rx="2" /><line x1="6" y1="6" x2="6.01" y2="6" /><line x1="6" y1="18" x2="6.01" y2="18" /></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol>
+        <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" /></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" /></symbol>
+    </svg>
+
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="site-header" id="topo">
+        <div class="container site-header__bar">
+            <a class="brand" href="#topo" aria-label="Joanatas">
+                <img class="brand__mark" src="assets/img/logo.png" alt="Logo" width="34" height="34">
+                <span class="brand__name">Joanatas</span>
+            </a>
+
+            <nav class="site-nav" id="site-nav">
+                <ul class="site-nav__list">
+                    <li><a class="site-nav__link" href="#bio">Sobre</a></li>
+                    <li><a class="site-nav__link" href="#mentalidade">Perfil</a></li>
+                    <li><a class="site-nav__link" href="#skills">Competências</a></li>
+                    <li><a class="site-nav__link" href="#servicos">Serviços</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-header__actions">
+                <a class="btn btn--outline" href="https://admin.joanatas.com" rel="noopener">
+                    <svg class="icon" aria-hidden="true"><use href="#i-lock" /></svg>
+                    <span>Área Restrita</span>
+                </a>
+                <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+                    <svg class="icon" aria-hidden="true"><use href="#i-menu" /></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- Hero -->
+        <section class="hero" id="bio">
+            <div class="container hero__grid">
+                <div class="hero__content">
+                    <span class="eyebrow">Desenvolvedor Backend &amp; Arquiteto de Soluções</span>
+                    <h1 class="hero__title">Conectando software, hardware e processos de negócio.</h1>
+                    <p class="hero__subtitle">
+                        Especializado em ecossistemas Rust, TypeScript/Node.js e React, integrações de sistemas,
+                        automação e controle de acesso físico. Experiência em projetar soluções escaláveis que
+                        resolvem problemas reais — menos sobre escrever código, mais sobre criar a arquitetura e
+                        a modelagem correta.
+                    </p>
+                    <div class="hero__cta">
+                        <a class="btn btn--primary" href="#mentalidade">
+                            <span>Perfil Profissional</span>
+                            <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+                        </a>
+                        <a class="btn btn--ghost" href="#skills">Competências Técnicas</a>
+                    </div>
+                    <div class="hero__socials">
+                        <a class="social-link" href="https://github.com/joanatas" target="_blank" rel="noopener" aria-label="GitHub">
+                            <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a class="social-link" href="https://linkedin.com/in/joanatas" target="_blank" rel="noopener" aria-label="LinkedIn">
+                            <svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a class="social-link" href="mailto:joanatasmartins@gmail.com" aria-label="E-mail">
+                            <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+                            <span>E-mail</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mentalidade / Perfil -->
+        <section class="section section--alt" id="mentalidade">
+            <div class="container">
+                <header class="section__header">
+                    <span class="eyebrow">Perfil Profissional</span>
+                    <h2 class="section__title">O que molda meu trabalho</h2>
+                    <p class="section__desc">
+                        Construindo sistemas robustos com visão de dono e foco no longo prazo.
+                    </p>
+                </header>
+
+                <div class="grid grid--3">
+                    <article class="card">
+                        <h3 class="card__title">Pensa como dono, não como funcionário</h3>
+                        <p class="card__text">
+                            Foco primário em escalabilidade, arquitetura, experiência do usuário e riscos operacionais.
+                            Mais focado em evitar problemas futuros do que apenas fazer funcionar temporariamente.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Obsessão silenciosa por eficiência</h3>
+                        <p class="card__text">
+                            Busca constante por automatizar processos, reduzir etapas, eliminar dependências e simplificar.
+                            Desconforto com trabalho manual e burocracia desnecessária.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Independência mais que status</h3>
+                        <p class="card__text">
+                            Sistemas e infraestrutura própria. O objetivo final é ter controle ponta a ponta e depender o
+                            mínimo possível de serviços de terceiros, com foco no longo prazo.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Capacidade de modelagem</h3>
+                        <p class="card__text">
+                            Habilidade de pegar um problema confuso do mundo real e transformá-lo em tabelas, regras de
+                            negócio, sincronizações e fluxos claros e operacionais.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Responsabilidade técnica</h3>
+                        <p class="card__text">
+                            Investigar e validar ideias bem encaminhadas para reduzir a chance de erro ao invés de atirar
+                            no escuro. Decisões sempre embasadas.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Perfeccionismo estrutural</h3>
+                        <p class="card__text">
+                            Procura constante pela arquitetura ideal e pela modelagem exata, resultando na construção de
+                            sistemas extremamente robustos, confiáveis e maduros.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competencias -->
+        <section class="section" id="skills">
+            <div class="container">
+                <header class="section__header">
+                    <span class="eyebrow">Stack &amp; Domínios</span>
+                    <h2 class="section__title">Competências Técnicas</h2>
+                    <p class="section__desc">
+                        Tecnologias e áreas onde atuo na criação de produtos e automações ponta a ponta.
+                    </p>
+                </header>
+
+                <div class="grid grid--2">
+                    <article class="card card--skill">
+                        <div class="card__head">
+                            <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#i-code" /></svg></span>
+                            <h3 class="card__title">Desenvolvimento de Software</h3>
+                        </div>
+                        <ul class="tag-list">
+                            <li>Rust (Axum, Tokio, SQLx)</li>
+                            <li>Node.js &amp; TypeScript</li>
+                            <li>React</li>
+                            <li>APIs RESTful</li>
+                            <li>Autenticação &amp; Autorização</li>
+                            <li>Webhooks</li>
+                        </ul>
+                    </article>
+
+                    <article class="card card--skill">
+                        <div class="card__head">
+                            <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#i-db" /></svg></span>
+                            <h3 class="card__title">Bancos de Dados</h3>
+                        </div>
+                        <ul class="tag-list">
+                            <li>PostgreSQL</li>
+                            <li>Modelagem Relacional</li>
+                            <li>Otimização de Consultas</li>
+                            <li>Integridade de Dados</li>
+                            <li>Migrações</li>
+                        </ul>
+                    </article>
+
+                    <article class="card card--skill">
+                        <div class="card__head">
+                            <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#i-shield" /></svg></span>
+                            <h3 class="card__title">Controle de Acesso Físico</h3>
+                        </div>
+                        <ul class="tag-list">
+                            <li>Sistemas Corporativos</li>
+                            <li>Controladores Faciais Intelbras</li>
+                            <li>Integração Software/Hardware</li>
+                            <li>Sincronização Biométrica</li>
+                            <li>Sistemas RFID</li>
+                        </ul>
+                    </article>
+
+                    <article class="card card--skill">
+                        <div class="card__head">
+                            <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#i-api" /></svg></span>
+                            <h3 class="card__title">Integrações &amp; Infraestrutura</h3>
+                        </div>
+                        <ul class="tag-list">
+                            <li>Linux &amp; Systemd</li>
+                            <li>Nginx Reverse Proxy</li>
+                            <li>FFmpeg &amp; Processamento de Mídia</li>
+                            <li>Bots &amp; Automação (Telegram)</li>
+                            <li>Self-Hosting (ARM64)</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projetos e Servicos -->
+        <section class="section section--alt" id="servicos">
+            <div class="container">
+                <header class="section__header">
+                    <span class="eyebrow">Ecossistema</span>
+                    <h2 class="section__title">Projetos &amp; Serviços</h2>
+                </header>
+
+                <div class="grid grid--3">
+                    <a class="card card--link" href="https://kitta.joanatas.com" target="_blank" rel="noopener">
+                        <h3 class="card__title">Kitta</h3>
+                        <p class="card__text">Checklist de contas a pagar com lembretes automáticos e controle mensal no celular.</p>
+                        <span class="card__cta">Acessar projeto &rarr;</span>
+                    </a>
+
+                    <a class="card card--link" href="https://play.joanatas.com" target="_blank" rel="noopener">
+                        <h3 class="card__title">Jellyfin</h3>
+                        <p class="card__text">Servidor de mídia próprio integrado ao pipeline automatizado de organização.</p>
+                        <span class="card__cta">Abrir player &rarr;</span>
+                    </a>
+
+                    <a class="card card--link" href="https://plex.joanatas.com" target="_blank" rel="noopener">
+                        <h3 class="card__title">Plex</h3>
+                        <p class="card__text">Catálogo pessoal de filmes e séries com atualização automática de biblioteca.</p>
+                        <span class="card__cta">Abrir player &rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <p>&copy; <span id="year">2026</span> Joanatas Martins. Todos os direitos reservados.</p>
+            <a href="https://admin.joanatas.com" rel="noopener">Área Restrita</a>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
